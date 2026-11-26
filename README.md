@@ -2,6 +2,15 @@
 
 A Claude skill that makes Claude talk in festive Christmas slang, in any language, while keeping answers accurate and clear.
 
+![The same Python answer from normal Claude and from Christmas Talk in Jolly mode](assets/demo.png)
+
+**Install in Claude Code:**
+
+```
+/plugin marketplace add juansturla/christmas-talk
+/plugin install christmas-talk@christmas-talk
+```
+
 ## What it does
 
 - **Three levels:** Light (a professional wink), Jolly (the default) and North Pole (full holiday spirit).
@@ -44,6 +53,8 @@ A Claude skill that makes Claude talk in festive Christmas slang, in any languag
 skills/
   christmas-talk/
     SKILL.md         # the skill itself
+assets/
+  demo.png           # README screenshot
 ```
 
 ## License
