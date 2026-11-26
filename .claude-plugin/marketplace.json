@@ -1,0 +1,11 @@
+{
+  "name": "christmas-talk",
+  "owner": { "name": "Juan" },
+  "plugins": [
+    {
+      "name": "christmas-talk",
+      "source": "./",
+      "description": "Makes Claude talk in festive Christmas slang, in any language."
+    }
+  ]
+}

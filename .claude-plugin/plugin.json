@@ -1,0 +1,8 @@
+{
+  "name": "christmas-talk",
+  "version": "1.0.0",
+  "description": "Makes Claude talk in festive Christmas slang, in any language, with three levels: Light, Jolly and North Pole.",
+  "author": { "name": "Juan" },
+  "license": "MIT",
+  "keywords": ["christmas", "holiday", "style", "slang", "fun"]
+}
