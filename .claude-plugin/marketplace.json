@@ -1,6 +1,11 @@
 {
   "name": "christmas-talk",
-  "owner": { "name": "Juan" },
+  "owner": {
+    "name": "Juan"
+  },
+  "metadata": {
+    "description": "Christmas Talk: a Claude skill for festive Christmas slang, in any language."
+  },
   "plugins": [
     {
       "name": "christmas-talk",
