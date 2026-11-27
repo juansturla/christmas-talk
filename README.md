@@ -2,7 +2,7 @@
 
 A Claude skill that makes Claude talk in festive Christmas slang, in any language, while keeping answers accurate and clear.
 
-![The same Python answer from normal Claude and from Christmas Talk in Jolly mode](assets/demo.png)
+![Animated demo: the same Python answer from normal Claude, then from Christmas Talk in Jolly mode](https://github.com/juansturla/christmas-talk/releases/download/christmas-talk--v1.0.1/christmas-talk-demo.gif)
 
 **Install in Claude Code:**
 
@@ -53,8 +53,6 @@ A Claude skill that makes Claude talk in festive Christmas slang, in any languag
 skills/
   christmas-talk/
     SKILL.md         # the skill itself
-assets/
-  demo.png           # README screenshot
 ```
 
 ## License
